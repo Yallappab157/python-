@@ -1,6 +1,6 @@
 ## finding who is topper using lists
 #01Marks
-'''Students=["ram","shyam","hari",'sita']
+Students=["ram","shyam","hari",'sita']
 Marks=[90,85,95,70]
 Heighest=max(Marks)
 Position=Marks.index(Heighest)
@@ -32,7 +32,7 @@ Marks.sort()
 print(Marks)
 print(Marks[-1])
 print(Marks[0])
-print((Marks[-1])-(Marks[0]))''' # output [70, 85, 90, 92, 95],95,70,25
+print((Marks[-1])-(Marks[0])) # output [70, 85, 90, 92, 95],95,70,25
 
 #05 marks below the average :
 Marks=[90,85,95,70,92]
