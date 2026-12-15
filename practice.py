@@ -1,4 +1,4 @@
-class student:
+'''class student:
     def __init__(self,name,marks):
         self.name=name
         self.marks=marks
@@ -35,4 +35,28 @@ for i in range (n):
 for student in students:
     student.display()
 
-print("hello")
+print("hello")'''
+
+#even number or odd number
+num=int(input("Enter the number:"))
+if num%2==0:
+    print("Even number")
+    if num==0:
+        print("Zero")
+    elif num>0:
+        print("Positive even number")
+    elif num<0:
+        print("Negative even number")
+    else:
+        print("Invalid input")
+elif num%2!=0:
+    print("Odd number")
+    if num>0:
+        print("Positive odd number")
+    elif num<0:
+        print("Negative odd number")
+    else:
+        print("Invalid input")
+else:
+    print("Enter the valid number")
+
