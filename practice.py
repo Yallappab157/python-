@@ -35,7 +35,7 @@ for i in range (n):
 for student in students:
     student.display()
 
-print("hello")'''
+print("hello")
 
 #even number or odd number
 num=int(input("Enter the number:"))
@@ -60,3 +60,26 @@ elif num%2!=0:
 else:
     print("Enter the valid number")
 
+'''
+num1=int(input("Enter the first number:"))
+num2=int(input("Enter the second number:"))
+num3=int(input("Enter the third number:"))
+if num1>num2 and num1>num3:
+    print("NUM1 is greater:",num1)
+elif num2>num1 and num2>num3:
+    print("NUM2 is greater:",num2)
+elif num3>num1 and num3>num2:
+    print("NUM3 is greater:",num3)
+elif num1==num2==num3:
+    print("All numbers are equal")
+elif num1==num2 and num1>num3:
+    print("both shares same value:",num1,num2)
+elif num1==num3 and num1>num2:
+    print("both shares same value:",num1,num3)
+elif num2==num3 and num2>num1:
+    print("both shares same value:",num2,num3)
+else:
+    print("Invalid input")
+#this can be done using max function:
+largest = max(num1, num2, num3)
+print("Largest number:", largest)
