@@ -149,3 +149,8 @@ reuses modules ect
 17) Closure:
    A closure is an inner function that remebers the variables of the outer function even after the outer functionn has  finished
       
+ this is a simple program to calculate the sum of numbers from 1 to 10 using a for loop. 
+ The variable 'total' is initialized to 0, and then we iterate through the range of numbers 
+ from 1 to 10 (inclusive). In each iteration, we add the current number 'i' to 'total'. Finally, we print the total sum.
+
+ #simple program to get table of a number using for loop

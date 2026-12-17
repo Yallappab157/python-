@@ -60,7 +60,7 @@ elif num%2!=0:
 else:
     print("Enter the valid number")
 
-'''
+
 num1=int(input("Enter the first number:"))
 num2=int(input("Enter the second number:"))
 num3=int(input("Enter the third number:"))
@@ -82,4 +82,31 @@ else:
     print("Invalid input")
 #this can be done using max function:
 largest = max(num1, num2, num3)
-print("Largest number:", largest)
+print("Largest number:", largest)'''
+
+for i in range(10, 0, -2):
+    print(i)
+
+for i in range(1, 10):
+    print(i)
+sum=0
+i=1
+for i in range(1,11):
+    sum+=i
+    i+=1
+print("Sum of numbers from 1 to 10:", sum)
+
+# this is a simple program to calculate the sum of numbers from 1 to 10 using a for loop. 
+# The variable 'total' is initialized to 0, and then we iterate through the range of numbers 
+# from 1 to 10 (inclusive). In each iteration, we add the current number 'i' to 'total'. Finally, we print the total sum.
+total = 0
+
+for i in range(1, 11):
+    total += i
+
+print(total)
+
+# simple program to get table of a number using for loop
+number = int(input("Enter a number to get its multiplication table: "))
+for i in range(1,11):
+    print(f"{number} X {i} = {number*i}")
