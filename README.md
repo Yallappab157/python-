@@ -154,3 +154,4 @@ reuses modules ect
  from 1 to 10 (inclusive). In each iteration, we add the current number 'i' to 'total'. Finally, we print the total sum.
 
  #simple program to get table of a number using for loop
+sum of odd numbers and sum of even numbers from 1 to 20 

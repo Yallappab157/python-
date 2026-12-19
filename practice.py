@@ -82,7 +82,7 @@ else:
     print("Invalid input")
 #this can be done using max function:
 largest = max(num1, num2, num3)
-print("Largest number:", largest)'''
+print("Largest number:", largest)
 
 for i in range(10, 0, -2):
     print(i)
@@ -110,3 +110,25 @@ print(total)
 number = int(input("Enter a number to get its multiplication table: "))
 for i in range(1,11):
     print(f"{number} X {i} = {number*i}")
+for i in range(1, 6):
+    print(i)
+
+print("Finished")'''
+
+
+for i in range(1,20):
+    if i%2==0:
+        print(i)
+    else:
+        print("INvalid")#IT will print even numbers from 1 to 20 and
+                        #   for odd numbers it will print "Invalid"
+for i in range(2,21,2):
+    print(i)
+sum=0
+for i in range(2,21,2):
+    sum+=i
+print("Sum of even numbers from 1 to 20:", sum)
+total=0
+for i in range(1,21,2):
+    total+=i
+print("Sum of odd numbers from 1 to 20:", total)
