@@ -1,157 +1,394 @@
-### python:
-# functions(2nd.py):
-1)What is a function?
-A block of reusable code.
+# Python Programming – Theory Notes
 
-2)Why are functions used?
-To avoid repetition and improve readability.
+## 1. Functions
 
-3)Difference between function definition and function call?
-Definition creates it, call runs it.
+**Definition:** A function is a reusable block of code that performs a specific task.
 
-4)What are parameters and arguments?
-Parameters receive values; arguments are the values passed.
+**Why are functions used?**
+- To avoid code repetition.
+- To improve readability.
+- To make programs easier to maintain.
 
-5)What is return?
-Sends a value back from a function. 
-example: def greet():
-              print("hello")
-         greet()     
+**Important terms:**
+- **Function Definition:** Creating a function using `def`.
+- **Function Call:** Executing a function.
+- **Parameters:** Variables that receive values.
+- **Arguments:** Actual values passed to a function.
+- **Return:** Sends a result back from a function.
 
-# Lists:
-1) why we use lists
-it stores multiple values in single variable,
-easy processing usng loops 
-used in DSA,AIML,web devlomnt,data science
-2)indexing,slicing,append(),remove(),insert()
-3)for finding second highest,3rd,etc we use sort() function and -ve indexing 
-4) count, total,for loop, used to find counting.....
+**Example:** A greeting function that displays "Hello" whenever it is called.
 
-# strings: 
-strings is a simply text ex;name="yallappa"
-indexing,slicing,name.upper(),name.lower(),len(),name.capatalize()
-replace(), endswith(), startswith(), 
-checking if a word is present in srting...
+## 2. Lists
 
-# Dictionaries: 
---dictionary is important concept used for storing the marks of the students and various things
-in this key : value are used....
---while storing the integers we must not use the "", because it becomes the string.. we we have to store without double cte.....
---lerant loops with dictionaries.. #04 question...
---using loops,list,dictionaries we find topper,low scorer,avg marks.....
---finding the student marks by name or by marks....
---finding distinctions students and printing names and marks both....
---Upadating marks of a student, and deleting student....
---key()
---Values()
---get()
+**Definition:** A list stores multiple values in a single variable. Lists are ordered and mutable (changeable).
 
-# File handling....
---Write 'w' writes in the file and if old content is there it deletes the content...
---read 'r' only reads the content and prints that if we want that, nothing deleted....
--- append 'a' adds the element at last without deleting any thing....
---readline(), readlines(), write for multple lines...
---for count lines len()...
--- for data in one line for counting the length its takes every characters...
+**Why are lists used?**
+- To store multiple values.
+- To process data using loops.
+- To manage collections of information.
+- Commonly used in DSA, AI/ML, web development and data science.
 
-# Exception handling....
-try: means try this code...
-except: if an error occurs then run this block...
-in this try: runs first if error occurs then except...
-for taking int input if user entrs abc then prog crashes.... if we use the exception then it will not crash.....
-raise: is used to create and throw a custom exception when a specific condition is not satisfied 
-finally: the finallu is a block that always executes after the try and except block,regaedless of whether an error occurs.
-# OOP (objective-oriented prog)....
- learnt class, object, attrubute, pass,
- __init__():
- --methods {display()} prints data ....
--- by using the loops we can store 100 students details by giving range in loop...
- 
----encapsulation...
-  it protects the data...
-  set_marks(for stu marks) : validates the marks before updating
----inheritence....
--- inheritance pillar of OOP : it inherits the data from the parent class to child class...
-for example a class person as age and name ... student class also inherits the same things ...
-super(). __init__: is used to inherit the parent class data .....
+**Important operations:**
+- **Indexing:** Accessing an element using its position.
+- **Slicing:** Extracting a portion of a list.
+- **append():** Adds an element at the end.
+- **insert():** Adds an element at a specified position.
+- **remove():** Removes a specified value.
+- **pop():** Removes an element by position or removes the last element by default.
+- **sort():** Arranges elements in ascending order by default.
+- **count():** Counts occurrences of an element.
+- **len():** Finds the number of elements.
 
---- POLYMORPHISM....
-Poly means many and morph means forms.....
-same thing which as different outputs for example all animals and birds as sound as common but noise different like bark moo , kaaa ect....
----METHOD OVERRIDING---
-parental class is overrinding by child class
-super(): this method in overrinding will help to print both the parental class and child class
---- METHOD OVERLoADING....
-method overloading means using the same method with different numbers of arguments
-for example: a,b=0,c=0
----ABSTRACTION...
-means hiding the implementaion details and only showing the imopratant details or features...
+**Negative Indexing:** Accesses elements from the end of a list. For example, -1 refers to the last element.
 
----Multiple Inheritance...
-Multiple inheritance ia a type inheritance where one child class inherits the properties and methods fron two or more parent classes...
+**Applications:**
+- Finding highest, second-highest and lowest marks.
+- Calculating total and average marks.
+- Counting elements.
+- Storing student records.
+- Finding toppers and low scorers.
 
----Multilevel inheritance....
-multilevel inheritance is a type of inheritance whre child class inherits from another child class, forming chain of inheritance
-for example inheriting the land from grandfather and house from father to son...
+## 3. Strings
 
----Hierarchial inheritance....
-is type of inheritance where one parent class is inherited by one or more child class.... 
---- Hybrid Inheritance....
-is type in which two or more types of ineritance is included
-it includes multiple and multilevel inheritance
+**Definition:** A string is a sequence of characters enclosed in single or double quotation marks.
 
----Method Resolution Order...
-MRO is the order in which python searches parent classes when the same method exists in  multiple parent classes......
-# Modules....
-A module is a python file that contains functions , classes, and variables, which can be imported and reused in another python program....
-# Packages:
-a package is a folder that contains one or more python modules and used to organize related code.
-uses: to organize code neeatly
-reuses modules ect
+**Important operations:**
+- **Indexing:** Accesses individual characters.
+- **Slicing:** Extracts part of a string.
+- **upper():** Converts text into uppercase.
+- **lower():** Converts text into lowercase.
+- **capitalize():** Converts the first character to uppercase.
+- **len():** Counts the number of characters.
+- **replace():** Replaces specified text.
+- **startswith():** Checks whether a string starts with specific text.
+- **endswith():** Checks whether a string ends with specific text.
+- **in operator:** Checks whether a word or character exists in a string.
 
-# advanced functions in python......
-1) *args:
-    allows a function to accept any number of positional arguements
-2) **kwargs:
-  allows a function to accept any number of keyword arguments.
-3) lambda function:
-  A lambda function is a small anonymouse function that can have any number of arguments but only one expression.
-4) map():
-   map() is used to apply a function to every9 element in an iterable (like a list or tuple)
-   iif we double marks of students we use map()
-5) filter():
-  is used to select only those elements that satisfy a given condition.
+**Example:** Storing a student's name, converting it to uppercase and checking whether a particular word exists.
 
-6) reduce():
-  is used to reduce all the elements of an iterable into a single value.
-7) Recursion:
-  Recursion is a technique in which a function calls itself until a stopping condition is met. used for factorial,fibonacci......
-8) iteration:
-  An iteration is an object that allows us to access elements
-  of a collection one by one......
-  Python uses iterators internally for lists, tuples,strings,dictionaries....
-9) Generators:
-  A generator is a function that returns values one by one using the yield keyword instead of returning all at once.......
-10) Decorator:
-  A decorator is used to an existing function without changing its original code......
-11) Virtual environment():
-  is an isolated python environment that keeps the packages of one project( inside the project virtual environment)
-12) List comprehension:
-   It is shorter way to create a list using a loop.
-13) List comprehension:
-   A short way to create a list by adding only that satisfy a condition.
-14) Dictionary comprehension:
-   a short way to create a dictionary in one line.
-15) Set comprehension:
-   A short way to create a set in one line . A set stores only unique values.
-16) Generator expression:
-   A short way to create a generator using parentheses() instead of square brackets[]
-17) Closure:
-   A closure is an inner function that remebers the variables of the outer function even after the outer functionn has  finished
-      
- this is a simple program to calculate the sum of numbers from 1 to 10 using a for loop. 
- The variable 'total' is initialized to 0, and then we iterate through the range of numbers 
- from 1 to 10 (inclusive). In each iteration, we add the current number 'i' to 'total'. Finally, we print the total sum.
+## 4. Dictionaries
 
- #simple program to get table of a number using for loop
-sum of odd numbers and sum of even numbers from 1 to 20 
+**Definition:** A dictionary stores data in key-value pairs.
+
+**Example:** Storing student names as keys and their marks as values.
+
+**Important points:**
+- Keys must be unique.
+- Values can be repeated.
+- Keys and values are separated by a colon.
+- String keys require quotation marks.
+- Integer keys do not require quotation marks.
+- Dictionaries are mutable.
+
+**Important methods:**
+- **keys():** Returns all keys.
+- **values():** Returns all values.
+- **items():** Returns key-value pairs.
+- **get():** Retrieves a value using a key.
+- **update():** Updates existing data or adds new data.
+- **pop():** Removes a specified key-value pair.
+
+**Applications:**
+- Finding student toppers and low scorers.
+- Calculating average marks.
+- Finding student details using names or marks.
+- Identifying distinction students.
+- Updating and deleting student records.
+- Displaying student names and marks using loops.
+
+## 5. File Handling
+Definition: File handling is used to create, read, write and modify files using Python.
+
+File modes:
+
+r (Read): Reads existing file content without modifying it.
+
+w (Write): Writes content and replaces existing content.
+
+a (Append): Adds new content at the end without deleting existing content.
+
+x (Create): Creates a new file and raises an error if the file already exists.
+
+Important methods:
+
+read(): Reads the entire file content.
+
+readline(): Reads one line at a time.
+
+readlines(): Reads all lines and returns them as a list.
+
+write(): Writes content into a file.
+
+Other important points:
+
+Files can contain multiple lines.
+
+Lines can be counted by reading the file and counting line entries.
+
+Character counting includes letters, spaces and newline characters when they are present in the data.
+
+The with statement helps manage files and closes them automatically.
+
+Applications: Storing student details, reading records, writing reports and saving program results.
+
+6. Exception Handling
+
+Definition: Exception handling is used to manage runtime errors and prevent unexpected program termination.
+
+Important keywords:
+
+try: Contains code that may generate an error.
+
+except: Handles the error if an exception occurs.
+
+else: Executes when no exception occurs in the try block.
+
+finally: Executes whether an exception occurs or not.
+
+raise: Manually generates an exception when a specific condition is not satisfied.
+
+Example: If a program expects an integer but the user enters text such as "abc", exception handling can manage the ValueError instead of allowing the program to terminate unexpectedly.
+
+7. Object-Oriented Programming (OOP)
+
+Definition: OOP is a programming approach based on classes and objects.
+
+Important concepts:
+
+Class: A blueprint used to create objects.
+
+Object: An instance of a class.
+
+Attribute: A variable belonging to a class or object.
+
+Method: A function defined inside a class.
+
+init(): A special method used to initialize objects.
+
+self: Refers to the current object.
+
+pass: An empty placeholder statement.
+
+Example: A Student class containing student name, age, marks and a method to display student details.
+
+Four Pillars of OOP
+
+1. Encapsulation
+
+Wrapping data and methods together inside a class and controlling access to the data.
+
+Example: A set_marks() method validates student marks before updating them.
+
+2. Inheritance
+
+A child class acquires properties and methods from a parent class.
+
+Example: A Student class inherits name and age from a Person class.
+
+super(): Used to access parent-class methods and constructors.
+
+3. Polymorphism
+
+One interface or method can behave differently in different situations.
+
+Example: Different animals produce different sounds, such as a dog barking and a cow mooing.
+
+4. Abstraction
+
+Hiding implementation details and showing only essential features.
+
+Example: Driving a car without needing to understand the internal working of its engine.
+
+Types of Inheritance
+
+Single Inheritance: One child class inherits from one parent class.
+
+Multiple Inheritance: One child class inherits from two or more parent classes.
+
+Multilevel Inheritance: A class inherits from another derived class, forming a chain.
+
+Hierarchical Inheritance: Multiple child classes inherit from one parent class.
+
+Hybrid Inheritance: A combination of two or more types of inheritance.
+
+Other OOP Concepts
+
+Method Overriding: A child class provides its own implementation of a method already defined in its parent class.
+
+Method Overloading: Using the same method name with different parameter combinations. Python does not directly support traditional method overloading, but similar behaviour can be achieved using default arguments and *args.
+
+Method Resolution Order (MRO): The order in which Python searches classes for a method, especially in multiple inheritance.
+
+8. Modules and Packages
+
+Module: A Python file containing functions, classes and variables that can be imported and reused in another Python program.
+
+Example: The math module provides mathematical functions such as square root and power.
+
+Package: A folder containing related Python modules used to organize code.
+
+Uses:
+
+Organizes code neatly.
+
+Improves code reusability.
+
+Makes large projects easier to maintain.
+
+Groups related modules together.
+
+9. Advanced Functions in Python
+
+*1. args
+
+Allows a function to accept any number of positional arguments.
+
+Example: A function that accepts and adds multiple numbers.
+
+**2. kwargs
+
+Allows a function to accept any number of keyword arguments in key-value form.
+
+Example: A function that accepts student name, age and marks as named arguments.
+
+3. Lambda Function
+
+A small anonymous function that can accept multiple arguments but contains only one expression.
+
+Example: Calculating the square of a number.
+
+4. map()
+
+Applies a given function to every element in an iterable.
+
+Example: Doubling the marks of all students in a list.
+
+5. filter()
+
+Selects only those elements that satisfy a given condition.
+
+Example: Selecting students who scored above 80 marks.
+
+6. reduce()
+
+Combines all elements of an iterable into a single result.
+
+Example: Calculating the total of all numbers in a list.
+
+7. Recursion
+
+A technique in which a function calls itself until a stopping condition is met.
+
+Example: Calculating factorial and Fibonacci numbers.
+
+8. Iteration
+
+The process of accessing elements one by one, usually through loops.
+
+Example: Accessing every element in a list using a for loop.
+
+9. Iterator
+
+An object that allows elements to be accessed one at a time.
+
+Example: Lists, tuples and strings can be traversed using iterators.
+
+10. Generator
+
+A special type of function that produces values one at a time using the yield keyword instead of returning all values at once.
+
+Example: Generating a sequence of numbers.
+
+11. Decorator
+
+A function used to modify or extend the behaviour of another function without changing its original code.
+
+Example: Measuring the execution time of a function.
+
+12. Closure
+
+An inner function that remembers variables from its enclosing function even after the outer function has finished executing.
+
+Example: A function that remembers a previously stored value.
+
+10. Comprehensions
+
+Definition: Comprehensions provide a shorter way to create collections using a single expression.
+
+Types:
+
+List Comprehension: A short way to create a list using an iterable.
+
+Conditional List Comprehension: Creates a list containing only elements that satisfy a condition.
+
+Dictionary Comprehension: Creates a dictionary in a single expression.
+
+Set Comprehension: Creates a set containing unique elements.
+
+Generator Expression: Creates a generator using parentheses instead of square brackets.
+
+Examples:
+
+List comprehension: Creating squares of numbers.
+
+Conditional list comprehension: Selecting even numbers.
+
+Dictionary comprehension: Storing numbers and their squares as key-value pairs.
+
+Set comprehension: Extracting unique values.
+
+Generator expression: Generating squares one at a time.
+
+11. Virtual Environment
+
+Definition: A virtual environment is an isolated Python environment that keeps project-specific packages separate from other projects.
+
+Uses:
+
+Prevents package conflicts.
+
+Manages dependencies separately.
+
+Keeps projects organized.
+
+Allows different projects to use different package versions.
+
+12. Basic Python Programs and Concepts
+
+1. Sum of Numbers from 1 to 10
+
+Uses a total variable initialized to zero and a for loop to add numbers from 1 to 10.
+
+Example: The final sum is 55.
+
+2. Multiplication Table
+
+Takes a number as input and uses a for loop to multiply it by numbers from 1 to 10.
+
+Example: The multiplication table of 5 gives results from 5 to 50.
+
+3. Sum of Even Numbers from 1 to 20
+
+Uses a loop with a step of 2 to access even numbers and calculates their total.
+
+Example: The final sum is 110.
+
+4. Sum of Odd Numbers from 1 to 20
+
+Uses a loop with a step of 2, starting from 1, to calculate the sum of odd numbers.
+
+Example: The final sum is 100.
+
+5. Count Even Numbers from 1 to 100
+
+Uses a loop and a counter variable to count numbers divisible by 2.
+
+Example: There are 50 even numbers between 1 and 100.
+1. break
+- Terminates the entire loop immediately.
+- Execution continues after the loop.
+- Used when you want to stop looping
+2. continue
+- Skips the current iteration.
+- Moves to the next iteration.
+- The loop does not terminate.

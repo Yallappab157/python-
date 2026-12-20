@@ -113,7 +113,7 @@ for i in range(1,11):
 for i in range(1, 6):
     print(i)
 
-print("Finished")'''
+print("Finished")
 
 
 for i in range(1,20):
@@ -132,3 +132,36 @@ total=0
 for i in range(1,21,2):
     total+=i
 print("Sum of odd numbers from 1 to 20:", total)
+length=len(range(1,21))
+print("Length of the range from 1 to 20:", length)
+
+for i in range(2,100,2):
+    print(len(range(2,101,2)))#it will print the length of the range from 2 to 100 with step size of 2
+for i in range(2,101,2):
+    continue
+length=len(range(2,101,2))
+print("Length of the range from 2 to 100 with step size of 2:",length)
+# 
+count=0
+for i in range(1,101):
+    if i%2==0:
+        count+=1
+print("Count of even numbers from 1 to 100:",count)  ''' 
+
+for i in range(1,20):
+    if i%3==0:
+        continue
+    print(i)
+for i in range(1,20):
+    if i==15:
+        break
+    print(i)
+
+for i in range(1, 21):
+    if i == 15:
+        break
+
+    if i % 3 == 0:
+        continue
+
+    print(i)
