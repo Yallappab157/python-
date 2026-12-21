@@ -146,7 +146,7 @@ count=0
 for i in range(1,101):
     if i%2==0:
         count+=1
-print("Count of even numbers from 1 to 100:",count)  ''' 
+print("Count of even numbers from 1 to 100:",count)  
 
 for i in range(1,20):
     if i%3==0:
@@ -164,4 +164,37 @@ for i in range(1, 21):
     if i % 3 == 0:
         continue
 
-    print(i)
+    print(i)'''
+
+for i in range(1, 3):
+    for j in range(1, 4):
+        print("*", end=" ")
+    print()
+for i in range(1, 4):
+    for j in range(1, 4):
+        print(j, end=" ")
+    print()
+for i in range(1, 4):
+    for j in range(1, 4):
+        print(i, end=" ")
+    print()
+
+for i in range(1, 5):
+    for j in range(1, i + 1):
+        print("*", end=" ")
+    print()
+
+for i in range(1, 5):
+    for j in range(1, i + 1):
+        print(j, end=" ")
+    print()
+
+for i in range(5, 0, -1):
+    for j in range(i-1,0,-1):
+        print("*", end=" ")
+    print()
+
+for i in range(4, 0, -1):
+    for j in range(1, i+1):
+        print(j, end=" ")
+    print()
