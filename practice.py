@@ -228,3 +228,15 @@ for i in range(1, 5):
     for j in range(1, i+1):
         print(i * j, end=" ")
     print()
+
+# functions
+def greet():
+    print("Hello! Welcome to Python")
+
+greet() 
+
+def welcome():
+    print("Welcome")
+
+welcome()
+welcome()
