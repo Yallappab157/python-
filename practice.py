@@ -210,7 +210,7 @@ for i in range(5, 0, -1):
 for i in range(3, 0, -1):
     for j in range(i, 0, -1):
         print(j, end=" ")
-    print()'''
+    print()
 for i in range(3, 0, -1):
     for j in range(i, 0, -1):
         print(j, end=" ")
@@ -239,4 +239,17 @@ def welcome():
     print("Welcome")
 
 welcome()
-welcome()
+welcome()'''
+
+
+def add(a, b):
+    return a + b
+
+result = add(10, 20)
+print(result)
+
+def multiply(a, b):
+    return a * b
+
+x = multiply(4, 5)
+print(x + 10)
